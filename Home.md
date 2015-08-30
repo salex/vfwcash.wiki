@@ -50,7 +50,7 @@ Date       Num    Desc                Account      Increase        Decrease
                   Transfer            Relief                       200.00
                   Food                Charity      200.00
                   Check               General                      200.00
-
+```
 
 Your preference, manage check number if all funds, or transfer funds. Regardless of how you enter data, it must balance, then any slit register will display where the money came from and went.
 
