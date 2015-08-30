@@ -45,7 +45,7 @@ You can modify any of the account name to suit you needs. All VFWCash needs to k
 I generally enter most transactions in the General fund and add Splits to other funds. An exception would be if you write a check out of another account and want the number displayed in that fund. But you can also just do a transfer in the General Fund in one or two transactions.
 
 ```
-Date       Num    Desc                Account      Increase        Decrease
+Date       Num    Desc                Account      Increase        Decrease 
 8/30/2915  2034   Bob SMITH VIN       General      200.00
                   Transfer            Relief                       200.00
                   Food                Charity      200.00
