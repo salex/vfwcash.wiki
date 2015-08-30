@@ -1,4 +1,4 @@
-Welcome to the vfwcash wiki!
+Welcome to the VFWcash wiki!
 
 ## Using GnuCash for fund-based account.
 
@@ -42,7 +42,7 @@ Your funds are defined by the children of **Checking Account**. You do not add t
 
 You can modify any of the account name to suit you needs. All VFWCash needs to know is the account name for the `Checking Account` and `Savings Account`. Your funds are then defined as the children of those accounts. I suggest just keeping the default name, except for **Cash in Wallet** and change that to **Cash**!
 
-I generally enter most transactions in the General fund and add Splits to other funds. An exception would be if you write a check out of another account and want the number displayed in that fund. But you can also just do a transfer in the General Fund
+I generally enter most transactions in the General fund and add Splits to other funds. An exception would be if you write a check out of another account and want the number displayed in that fund. But you can also just do a transfer in the General Fund in one or two transactions.
 
 ```
 Date       Num    Desc                Account      Increase        Decrease
@@ -51,7 +51,7 @@ Date       Num    Desc                Account      Increase        Decrease
                   Food                Charity      200.00
                   Check               General                      200.00
 
-Your Preference, manage check number if all funds, or transfer funds.
 
-Again, do not enter transactions in the Check Account.
+Your preference, manage check number if all funds, or transfer funds. Regardless of how you enter data, it must balance, then any slit register will display where the money came from and went.
 
+Again, do not enter transactions in the Checking Account. There is a option in GnuCash to make Checking Account a `placeholder` that prevents you from entering in that account, but there was something I didn't like about that.
