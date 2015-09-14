@@ -15,4 +15,14 @@ VFWCash is much like the Rails Thor application, it provides a CLI to do many th
 
 The API adds another version of the controller to responds to Ruby calls. It also loads the DB and responds to commands, but does not display the PDF, it just returns the Prawn PDF class.
 
-Since the Gcash instantiation included a  API attribute, you can call methods in the Gcash class to produce raw data (hashes).  This includes balances ;and transactions based on the report
+Since the Gcash instantiation is an API attribute, you can call methods in the Gcash class to produce raw data (hashes).  This includes balances and transactions based on the report
+
+For instance, to get the data needed for a split_register, you'd do something like this from irb:
+
+    require 'vfwcash'
+    api = Vfwcash::Api.new(date) # <=  @cash & @config
+    @cash = api.cash
+    @cash.get_fund_balances(from,to) @ <= gets and sets balances between two dates (usually month)
+    @response = @cash.split_register_api(date) # <= and array of transactions to produce the register.
+
+Note that dates are created in-between the lines!
