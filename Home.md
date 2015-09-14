@@ -52,6 +52,6 @@ Date       Num    Desc                Account      Increase        Decrease
                   Check               General                      200.00
 ```
 
-Your preference, manage check numbers if all funds, or transfer funds. Regardless of how you enter data, it must balance, then any slit register will display where the money came from and went.
+Your preference, manage check numbers if all funds, or transfer funds. Regardless of how you enter data, it must balance, then the split register will display where the money came from and where it went.
 
 Again, do not enter transactions in the Checking Account. There is a option in GnuCash to make Checking Account a `placeholder` that prevents you from entering in that account, but there was something I didn't like about that.
